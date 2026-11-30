@@ -24,6 +24,16 @@ x install jiq
 | Makefile | 10 | 0 | 2 | 1 |
 | Markdown | 0 | 72 | 36 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **2.1 / 10**
+
+评分最低的几项:
+
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Maintained** (0/10) — project is archived
+- **Token-Permissions** (-1/10) — No tokens found
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/fiatjaf/jiq>
@@ -47,12 +57,12 @@ x install jiq
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -82,4 +92,4 @@ jiq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T09:03:02Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:40:53Z._

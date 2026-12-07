@@ -1,3 +1,26 @@
+- repo: nix_stable_24_05
+  srcname: jiq
+  visiblename: jiq
+  version: 0.7.2
+  origversion: null
+  status: newest
+  summary: jid on jq - interactive JSON query tool using jq expressions
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: aur
+  srcname: jiq-git
+  binname: jiq-git
+  visiblename: jiq-git
+  version: 0.7.2.r3.geca3be1
+  origversion: 0.7.2.r3.geca3be1-1
+  status: rolling
+  summary: jid on jq - git trunk
+  maintainers:
+    - ilovemikael@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: jiq
   binname: jiq
@@ -21,29 +44,6 @@
   maintainers:
     - zoorat@aur
     - alexisbrenon@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: jiq-git
-  binname: jiq-git
-  visiblename: jiq-git
-  version: 0.7.2.r3.geca3be1
-  origversion: 0.7.2.r3.geca3be1-1
-  status: rolling
-  summary: jid on jq - git trunk
-  maintainers:
-    - ilovemikael@aur
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: jiq
-  visiblename: jiq
-  version: 0.7.2
-  origversion: null
-  status: newest
-  summary: jid on jq - interactive JSON query tool using jq expressions
-  maintainers:
-    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: nix_stable_24_11
@@ -80,6 +80,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: jiq
+  visiblename: jiq
+  version: 0.7.2
+  origversion: null
+  status: newest
+  summary: Interactive JSON query tool using jq expressions
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: jiq
   visiblename: jiq
   version: 0.7.2
